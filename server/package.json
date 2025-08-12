@@ -1,0 +1,24 @@
+{
+  "name": "raffle-server",
+  "version": "1.0.0",
+  "description": "Backend para la aplicación de sorteo de números con Express.js y SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "sqlite",
+    "backend",
+    "raffle-app"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
